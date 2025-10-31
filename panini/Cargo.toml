@@ -1,0 +1,16 @@
+[package]
+name = "panini"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+proc-macro = true
+
+[dependencies]
+cfg = { path = "../../cfg/cfg" }
+cfg-load = { path = "../../cfg/cfg-load" }
+gearley = { path = "../../gearley/gearley" }
+miniserde = "0.1"
+
+[dev-dependencies]
+panini-runtime = { path = "../panini-runtime/" }
