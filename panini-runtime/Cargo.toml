@@ -6,4 +6,6 @@ edition = "2024"
 [dependencies]
 gearley = { path = "../../gearley/gearley" }
 compact-bocage = { path = "../../gearley/compact-bocage" }
+cfg-load = { path = "../../cfg/cfg-load" }
+cfg = { path = "../../cfg/cfg" }
 miniserde = "0.1"

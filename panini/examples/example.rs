@@ -34,6 +34,7 @@ fn main() {
             string ::= Regexp("\"\\w+\"");
             lparen ::= "(";
             rparen ::= ")";
+            ignore ::= " ";
         }
     };
     println!("{:?}", grammar.parse("a ::= \"xyz\";"));

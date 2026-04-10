@@ -80,7 +80,7 @@ dependencies = [
 
 [[package]]
 name = "cfg"
-version = "0.10.0"
+version = "0.10.1"
 dependencies = [
  "bit-matrix 0.9.0",
  "bit-vec",
@@ -97,7 +97,7 @@ dependencies = [
 
 [[package]]
 name = "cfg-classify"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "bit-matrix 0.8.1",
  "bit-vec",
@@ -109,14 +109,14 @@ dependencies = [
 
 [[package]]
 name = "cfg-generate"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "cfg-symbol",
 ]
 
 [[package]]
 name = "cfg-grammar"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "bit-vec",
  "cfg-history",
@@ -127,7 +127,7 @@ dependencies = [
 
 [[package]]
 name = "cfg-history"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "cfg-symbol",
  "miniserde",
@@ -150,7 +150,7 @@ dependencies = [
 
 [[package]]
 name = "cfg-predict-distance"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "cfg-grammar",
  "cfg-history",
@@ -159,7 +159,7 @@ dependencies = [
 
 [[package]]
 name = "cfg-predict-sets"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "cfg-grammar",
  "cfg-symbol",
@@ -179,7 +179,7 @@ dependencies = [
 
 [[package]]
 name = "cfg-sequence"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "cfg-grammar",
  "cfg-history",
@@ -188,14 +188,14 @@ dependencies = [
 
 [[package]]
 name = "cfg-symbol"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "miniserde",
 ]
 
 [[package]]
 name = "cfg-symbol-bit-matrix"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "bit-matrix 0.9.0",
  "cfg-grammar",
@@ -441,6 +441,8 @@ dependencies = [
 name = "panini-runtime"
 version = "0.1.0"
 dependencies = [
+ "cfg",
+ "cfg-load",
  "compact-bocage",
  "gearley",
  "miniserde",
